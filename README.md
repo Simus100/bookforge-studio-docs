@@ -1,24 +1,58 @@
-<p align="center"><img src="docs/immagini/studio.svg" alt="BookForge Studio" width="76"></p>
+<p align="center"><img src="docs/immagini/studio.svg" alt="BookForge Studio" width="108"></p>
 
 <h1 align="center">BookForge Studio</h1>
-<p align="center"><strong>Leggi. Ascolta. Annota. Decidi.</strong></p>
-<p align="center">Scrittura e revisione del manoscritto sotto il controllo dell’autore.</p>
+<p align="center"><strong>Scrivi il romanzo scena per scena, ascolta come suona<br>e scegli quali revisioni far entrare nel manoscritto.</strong></p>
 
-[Studio e Suite](#studio-e-suite) · [Revisione](#come-funziona-la-revisione) · [Note metodologiche](docs/NOTE_METODOLOGICHE.md) · [Guida illustrata](docs/guida.md)
+<p align="center">
+<img alt="versione 1.0.0-beta.8" src="badges/versione.svg">
+<img alt="ascolto voci locali" src="badges/ascolto.svg">
+<img alt="AI facoltativa" src="badges/ai.svg">
+<img alt="lingua italiano" src="badges/lingua.svg">
+<img alt="licenza proprietaria" src="badges/licenza.svg">
+</p>
 
-**Versione 1.0.0-beta.8** · Documentazione pubblica · Software proprietario
+<p align="center">
+<a href="#studio-e-suite">Studio e Suite</a> ·
+<a href="#regia-del-libro">Regia</a> ·
+<a href="#tre-modalità-di-consegna">AI</a> ·
+<a href="#come-funziona-la-revisione">Revisione</a> ·
+<a href="docs/guida.md">Guida illustrata</a>
+</p>
 
-> Per richiedere il codice sorgente o una dimostrazione, scrivi all’autore Simone Macelloni a [admin@universalis.it](mailto:admin@universalis.it).
+---
+
+**BookForge Studio** è un ambiente di scrittura e revisione per chi lavora su romanzi, racconti e serie. Puoi cominciare da una pagina vuota o da un manoscritto già scritto, ascoltare un capitolo e raccogliere le correzioni mentre leggi. Con la **Suite** puoi anche disporre le scene su una tavola, consultare le regole del mondo narrativo e chiedere una nuova stesura a un modello linguistico.
+
+La [skill BookForge](https://github.com/Simus100/BookForge-docs) fornisce il metodo editoriale. Studio e Suite ti danno uno spazio in cui mettere alla prova le proposte sul testo e decidere quali conservare.
+
+> **Documentazione pubblica** · Per una dimostrazione o per richiedere i sorgenti, scrivi a [Simone Macelloni](mailto:admin@universalis.it).
 
 ![Il manoscritto al centro e, sulla destra, una correzione da confrontare con il testo originale](docs/screenshots/revisione-chiara.png)
 
 *Esempio di revisione in Studio con un testo dimostrativo.*
 
-## Perché questo progetto
+## Una revisione in cuffia
 
-Leggendo ad alta voce un dialogo, ti accorgi che due personaggi parlano allo stesso modo. Selezioni una battuta, spieghi cosa vuoi preservare e continui la lettura. Quando arriva la proposta, puoi confrontare le parole cambiate e decidere se inserirle nel libro.
+Al terzo ascolto di un dialogo ti accorgi che padre e figlia usano le stesse parole. Premi **Annota qui** sulla battuta della figlia. Studio ferma la lettura e aggancia la nota alla frase. Scrivi «Lei ha già deciso di partire. Falle evitare la domanda» e riprendi l’ascolto.
 
-BookForge Studio raccoglie testo, ascolto e annotazioni nello stesso spazio. La [skill BookForge](https://github.com/Simus100/BookForge-docs) offre il metodo editoriale per lavorare su voce, struttura e continuità.
+| | Testo |
+|---|---|
+| Originale | «Hai preso il biglietto?» «Sì, papà. Ho deciso di partire domattina.» |
+| Variante | «Hai preso il biglietto?» «La sveglia in cucina funziona ancora?» |
+
+La seconda battuta lascia al lettore il compito di intuire la partenza. Se la sveglia è già comparsa nel libro, può anche richiamare una scena precedente. Se quel dettaglio stona, puoi scartare la variante e conservare l’originale.
+
+### Leggere al proprio ritmo
+
+In Studio puoi importare testo semplice o Markdown, passare da un capitolo all’altro e richiudere i pannelli laterali. Il lettore vocale evidenzia la frase in corso. Puoi tornare indietro di una frase, rallentare la voce o interrompere lo scorrimento. Una volta scaricate le voci locali compatibili, la sintesi avviene sul computer.
+
+<details>
+<summary>Guarda la lettura in tema scuro e la revisione su smartphone</summary>
+
+<p align="center"><img src="docs/screenshots/modalita-scura.png" alt="Manoscritto e strumenti di lettura nel tema verde scuro" width="100%"></p>
+<p align="center"><img src="docs/screenshots/mobile-revisioni.png" alt="Schede di revisione a tutta larghezza sul telefono" width="340"></p>
+
+</details>
 
 ## Studio e Suite
 
@@ -34,14 +68,45 @@ Le librerie dei diversi ambienti sono separate. Per trasferire un libro conserva
 
 ![Due capitoli con scene da raccordare dopo lo spostamento](docs/screenshots/regia.png)
 
-Organizza il capitolo in scene, assegna a ciascuna un obiettivo e un punto di vista. Se sposti una scena, la Regia ti aiuta a riconoscere i raccordi da rileggere. Puoi poi richiedere una variante e valutarla prima di modificare il testo.
+Immagina di voler aprire il romanzo con la partenza della figlia e raccontare solo dopo la cena con il padre. In **Regia** ogni scena ha una posizione, un punto di vista e un obiettivo. Puoi provare un nuovo ordine e capire dove intervenire.
 
-La Suite permette di lavorare senza un collegamento AI diretto, usare un assistente collegato oppure configurare un provider personale. Puoi esaminare i riferimenti scelti, aggiungere una scheda e controllare la stima dei token prima di inviare.
+1. **Dividi il capitolo** al cursore per isolare la cena e la partenza. Se parti da una scaletta, crea direttamente le schede vuote.
+2. **Sposta la scena** trascinandola o scegliendo il capitolo e la posizione con il comando *Sposta*.
+3. **Rileggi i raccordi evidenziati**. Ora il lettore conosce già la destinazione della figlia. La cena può ruotare intorno a ciò che il padre sospetta.
+4. **Riadatta il passaggio** a mano oppure chiedi una variante. Confrontala con la scena di partenza prima di accettarla.
+
+Per una prima stesura scegli **Scrivi** sulla singola scena o **Scrivi capitolo** per lavorare su più scene insieme. Indica l’intenzione narrativa e la lunghezza desiderata. Dopo la tua approvazione, **Prossima stesura** porta alla prima parte ancora vuota.
+
+## Che cosa sa il modello del tuo libro?
+
+La Suite ti mostra i riferimenti scelti prima della consegna. Per un dialogo puoi includere il profilo dei due interlocutori e lasciare fuori la geografia del romanzo. Per una fuga attraverso la città, la mappa descritta nelle note può diventare il riferimento principale.
+
+| Materiale | Come lo usi nella Suite |
+|---|---|
+| **Carta del libro** | Definisci premessa, lettore, voce e vincoli. Accompagna il testo di lavoro anche quando escludi la Bibbia. |
+| **Bibbia** | Correggi le note per sezione, controlla i riferimenti inclusi e la stima dei token. Puoi scaricare la selezione in Markdown prima di inviarla. |
+| **Stato BookForge** | Importa il registro 2.0, modifica i campi consentiti e scarica il JSON aggiornato o la versione leggibile in Markdown. I dati tecnici e storici restano protetti. |
+| **Worldbuilding** | Rivedi luoghi, personaggi e regole del mondo nei file JSON, Markdown o TXT. Esporta i riferimenti modificati dalla libreria. |
+| **Taccuino** | Conserva idee private e soluzioni alternative fuori dalle richieste al modello. È incluso nel backup completo. |
+
+## Tre modalità di consegna
+
+Puoi scrivere e correggere a mano per tutto il tempo che vuoi. Quando desideri una proposta, la Suite offre tre modalità di consegna.
+
+| Modalità | Come funziona | Quando sceglierla |
+|---|---|---|
+| **Manuale e asincrona** | Scarichi le richieste, le consegni tu a un assistente e importi le risposte strutturate. | Vuoi raccogliere le note senza collegare un servizio o riprendere la revisione più tardi. |
+| **Assistente collegato** | Un assistente compatibile con MCP, come ChatGPT con il collegamento configurato, legge le richieste condivise e restituisce le proposte. | Vuoi discutere una scena in chat e tornare alla Suite per valutarla. |
+| **Provider personale** | Scegli servizio, indirizzo, modello ed eventuale chiave API. Sono supportati OpenAI, OpenRouter e servizi compatibili con Chat Completions, anche locali. | Vuoi scegliere direttamente il modello che prepara la stesura o la revisione. |
+
+Per i servizi locali contano i permessi di rete del browser e la compatibilità del server. I provider esterni possono applicare costi e conservare i testi ricevuti. Verifica il destinatario prima di confermare l’invio.
 
 ## Come funziona la revisione
 
+Ecco il percorso manuale in Studio. Puoi raccogliere più richieste e consegnarle insieme.
+
 ```mermaid
-flowchart LR
+flowchart TD
     A[Leggi e seleziona] --> B[Scrivi la tua indicazione]
     B --> C[Esporta il pacchetto JSON]
     C --> D[AI esterna]
@@ -58,7 +123,7 @@ flowchart LR
 5. **Importa la risposta strutturata**. Le proposte compaiono accanto alle tue annotazioni.
 6. **Confronta, approva oppure archivia**. L’importazione, da sola, non modifica il manoscritto.
 
-### Il significato di “deterministico”
+### Se il testo cambia nel frattempo
 
 La riscrittura rimane un lavoro generativo dell’AI esterna. Studio gestisce in modo strutturato l’esportazione e l’applicazione: verifica libro, pacchetto, richiesta e testo originale, quindi applica esattamente la sostituzione approvata.
 
@@ -68,7 +133,9 @@ Il pacchetto contiene un modello di risposta e un JSON Schema. I formati sono `b
 
 ## Dati e controllo dell’autore
 
-Il pacchetto manuale può includere capitoli interi. Nella Suite puoi verificare il contenuto in anteprima e scegliere se aggiungere la Bibbia. Il Taccuino è privato e compare nel backup completo. Conserva quel file con la stessa cura del manoscritto.
+**Per continuare a lavorare in Suite**, salva le bozze e scarica il backup JSON del progetto. Le bozze separate restano fuori dal backup. Per mantenere la struttura delle scene, ripristina il progetto in una versione dotata di Regia.
+
+**Per condividere un estratto**, esporta il capitolo confermato o i singoli riferimenti necessari. Controlla il contenuto prima della consegna, perché il pacchetto di revisione può includere capitoli interi e il backup completo contiene anche gli appunti privati.
 
 Leggi la [guida alle funzioni](docs/guida.md), segui [un esempio di lavoro](docs/panoramica.md) oppure consulta le [note su verifiche e limiti](docs/NOTE_METODOLOGICHE.md).
 
